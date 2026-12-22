@@ -1,0 +1,19 @@
+{
+  "id": "using-unite/data-sources/microsoft-ads/setup-microsoftads",
+  "title": "Setup",
+  "description": "Connect Microsoft Ads as a data source in Unite.",
+  "source": "@site/docs/using-unite/data-sources/microsoft-ads/setup-microsoftads.mdx",
+  "sourceDirName": "using-unite/data-sources/microsoft-ads",
+  "slug": "/using-unite/data-sources/microsoft-ads/setup-microsoftads",
+  "permalink": "/using-unite/data-sources/microsoft-ads/setup-microsoftads",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "title": "Setup",
+    "description": "Connect Microsoft Ads as a data source in Unite.",
+    "sidebar_position": 2
+  }
+}

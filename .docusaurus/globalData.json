@@ -181,6 +181,14 @@
               "sidebar": "docs"
             },
             {
+              "id": "using-unite/data-sources/linkedin-ads/prebuilt-reports",
+              "path": "/using-unite/data-sources/linkedin-ads/prebuilt-reports"
+            },
+            {
+              "id": "using-unite/data-sources/linkedin-ads/setup-linkedinads",
+              "path": "/using-unite/data-sources/linkedin-ads/setup-linkedinads"
+            },
+            {
               "id": "using-unite/data-sources/meta-ads/custom-reports",
               "path": "/using-unite/data-sources/meta-ads/custom-reports",
               "sidebar": "docs"
@@ -189,6 +197,14 @@
               "id": "using-unite/data-sources/meta-ads/setup-meta",
               "path": "/using-unite/data-sources/meta-ads/setup-meta",
               "sidebar": "docs"
+            },
+            {
+              "id": "using-unite/data-sources/microsoft-ads/prebuilt-reports",
+              "path": "/using-unite/data-sources/microsoft-ads/prebuilt-reports"
+            },
+            {
+              "id": "using-unite/data-sources/microsoft-ads/setup-microsoftads",
+              "path": "/using-unite/data-sources/microsoft-ads/setup-microsoftads"
             },
             {
               "id": "using-unite/data-sources/overview",

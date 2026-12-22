@@ -262,17 +262,17 @@
     },
     "config": "config---5-e-9-4f3"
   },
-  "/-d8d": {
+  "/-294": {
     "__comp": "__comp---theme-docs-root-5-e-9-0b6",
     "__context": {
       "plugin": "plugin---aba-d70"
     }
   },
-  "/-d0a": {
+  "/-8a1": {
     "__comp": "__comp---theme-doc-version-roota-7-b-5de",
     "__props": "__props---22-d-307"
   },
-  "/-e0b": {
+  "/-116": {
     "__comp": "__comp---theme-doc-roota-94-67a"
   },
   "/billing-cancellation-refund-c43": {
@@ -415,6 +415,14 @@
     "__comp": "__comp---theme-doc-item-178-a40",
     "content": "content---using-unite-data-sources-hubspot-setup-hubspot-8-c-0-9f4"
   },
+  "/using-unite/data-sources/linkedin-ads/prebuilt-reports-0d9": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---using-unite-data-sources-linkedin-ads-prebuilt-reports-5-d-5-660"
+  },
+  "/using-unite/data-sources/linkedin-ads/setup-linkedinads-e78": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---using-unite-data-sources-linkedin-ads-setup-linkedinads-775-405"
+  },
   "/using-unite/data-sources/meta-ads/custom-reports-974": {
     "__comp": "__comp---theme-doc-item-178-a40",
     "content": "content---using-unite-data-sources-meta-ads-custom-reportsa-8-a-55d"
@@ -422,6 +430,14 @@
   "/using-unite/data-sources/meta-ads/setup-meta-b14": {
     "__comp": "__comp---theme-doc-item-178-a40",
     "content": "content---using-unite-data-sources-meta-ads-setup-metad-78-336"
+  },
+  "/using-unite/data-sources/microsoft-ads/prebuilt-reports-96d": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---using-unite-data-sources-microsoft-ads-prebuilt-reports-6-b-0-4d8"
+  },
+  "/using-unite/data-sources/microsoft-ads/setup-microsoftads-de4": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---using-unite-data-sources-microsoft-ads-setup-microsoftads-7-f-9-829"
   },
   "/using-unite/data-sources/overview-e76": {
     "__comp": "__comp---theme-doc-item-178-a40",

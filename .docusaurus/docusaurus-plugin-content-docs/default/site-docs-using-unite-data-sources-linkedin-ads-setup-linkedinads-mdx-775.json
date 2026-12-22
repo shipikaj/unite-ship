@@ -1,0 +1,19 @@
+{
+  "id": "using-unite/data-sources/linkedin-ads/setup-linkedinads",
+  "title": "Setup",
+  "description": "Connect LinkedIn Ads as a data source in Unite.",
+  "source": "@site/docs/using-unite/data-sources/linkedin-ads/setup-linkedinads.mdx",
+  "sourceDirName": "using-unite/data-sources/linkedin-ads",
+  "slug": "/using-unite/data-sources/linkedin-ads/setup-linkedinads",
+  "permalink": "/using-unite/data-sources/linkedin-ads/setup-linkedinads",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "title": "Setup",
+    "description": "Connect LinkedIn Ads as a data source in Unite.",
+    "sidebar_position": 2
+  }
+}

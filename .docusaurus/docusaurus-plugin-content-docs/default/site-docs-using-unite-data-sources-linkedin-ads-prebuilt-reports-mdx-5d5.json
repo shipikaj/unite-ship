@@ -1,0 +1,19 @@
+{
+  "id": "using-unite/data-sources/linkedin-ads/prebuilt-reports",
+  "title": "Prebuilt Reports",
+  "description": "Explore the predefined LinkedIn Ads reports available in Unite.",
+  "source": "@site/docs/using-unite/data-sources/linkedin-ads/prebuilt-reports.mdx",
+  "sourceDirName": "using-unite/data-sources/linkedin-ads",
+  "slug": "/using-unite/data-sources/linkedin-ads/prebuilt-reports",
+  "permalink": "/using-unite/data-sources/linkedin-ads/prebuilt-reports",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "title": "Prebuilt Reports",
+    "description": "Explore the predefined LinkedIn Ads reports available in Unite.",
+    "sidebar_position": 3
+  }
+}

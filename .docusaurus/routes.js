@@ -124,15 +124,15 @@ export default [
   },
   {
     path: '/',
-    component: ComponentCreator('/', 'd8d'),
+    component: ComponentCreator('/', '294'),
     routes: [
       {
         path: '/',
-        component: ComponentCreator('/', 'd0a'),
+        component: ComponentCreator('/', '8a1'),
         routes: [
           {
             path: '/',
-            component: ComponentCreator('/', 'e0b'),
+            component: ComponentCreator('/', '116'),
             routes: [
               {
                 path: '/billing-cancellation-refund',
@@ -336,6 +336,16 @@ export default [
                 sidebar: "docs"
               },
               {
+                path: '/using-unite/data-sources/linkedin-ads/prebuilt-reports',
+                component: ComponentCreator('/using-unite/data-sources/linkedin-ads/prebuilt-reports', '0d9'),
+                exact: true
+              },
+              {
+                path: '/using-unite/data-sources/linkedin-ads/setup-linkedinads',
+                component: ComponentCreator('/using-unite/data-sources/linkedin-ads/setup-linkedinads', 'e78'),
+                exact: true
+              },
+              {
                 path: '/using-unite/data-sources/meta-ads/custom-reports',
                 component: ComponentCreator('/using-unite/data-sources/meta-ads/custom-reports', '974'),
                 exact: true,
@@ -346,6 +356,16 @@ export default [
                 component: ComponentCreator('/using-unite/data-sources/meta-ads/setup-meta', 'b14'),
                 exact: true,
                 sidebar: "docs"
+              },
+              {
+                path: '/using-unite/data-sources/microsoft-ads/prebuilt-reports',
+                component: ComponentCreator('/using-unite/data-sources/microsoft-ads/prebuilt-reports', '96d'),
+                exact: true
+              },
+              {
+                path: '/using-unite/data-sources/microsoft-ads/setup-microsoftads',
+                component: ComponentCreator('/using-unite/data-sources/microsoft-ads/setup-microsoftads', 'de4'),
+                exact: true
               },
               {
                 path: '/using-unite/data-sources/overview',

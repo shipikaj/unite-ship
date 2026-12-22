@@ -1,0 +1,258 @@
+---
+title: Prebuilt Reports
+description: Explore the predefined LinkedIn Ads reports available in Unite.
+sidebar_position: 3
+---
+
+# Prebuilt Reports
+
+Unite provides a collection of predefined LinkedIn Ads reports for common campaign, creative, conversion, and audience demographic reporting requirements. Each report includes a predefined set of dimensions and metrics, allowing you to configure a pipeline without manually selecting report fields.
+
+Use a prebuilt report when the available fields meet your reporting requirements. Otherwise, create a custom report by selecting the required dimensions and metrics.
+
+---
+
+## Available reports
+
+| Report | Aggregation |
+| --- | --- |
+| Ad Analytics by Campaign | Daily |
+| Ad Analytics By Creative | Daily |
+| Ad Analytics By Creative With Conversion Breakdown | Daily |
+| Monthly Ad Analytics by Member Country | Monthly |
+| Monthly Ad Analytics By Member Seniority | Monthly |
+| Monthly Ad Analytics By Member Company | Monthly |
+| Monthly Ad Analytics By Member Job Title | Monthly |
+| Monthly Ad Analytics By Member Location | Monthly |
+| Monthly Ad Analytics By Member Company Size | Monthly |
+| Monthly Ad Analytics By Member Job Function | Monthly |
+| Monthly Ad Analytics By Member Industry | Monthly |
+
+---
+
+## 1. Ad Analytics by Campaign
+
+**Report name:** `ad_analytics_by_campaign`
+
+Daily performance metrics grouped at the campaign level.
+
+| Type | Field | Label |
+| --- | --- | --- |
+| **Dimension** | `campaign_group_id` | Campaign Group ID |
+| **Dimension** | `campaign_id` | Campaign ID |
+| **Metric** | `action_clicks` | Action Clicks |
+| **Metric** | `ad_unit_clicks` | Ad Unit Clicks |
+| **Metric** | `approximate_member_reach` | Approximate Member Reach |
+| **Metric** | `audience_penetration` | Audience Penetration |
+| **Metric** | `clicks` | Clicks |
+| **Metric** | `cost_in_local_currency` | Cost In Local Currency |
+| **Metric** | `cost_in_usd` | Cost In USD |
+| **Metric** | `impressions` | Impressions |
+| **Metric** | `likes` | Likes |
+| **Metric** | `comments` | Comments |
+| **Metric** | `shares` | Shares |
+| **Metric** | `external_website_conversions` | External Website Conversions |
+| **Metric** | `total_engagements` | Total Engagements |
+| **Metric** | `one_click_leads` | One Click Leads |
+| **Metric** | `video_views` | Video Views |
+
+**Aggregation:** Daily
+
+---
+
+## 2. Ad Analytics By Creative
+
+**Report name:** `ad_analytics_by_creative`
+
+Daily performance metrics grouped by creative.
+
+| Type | Field | Label |
+| --- | --- | --- |
+| **Dimension** | `campaign_id` | Campaign Id |
+| **Dimension** | `creative_id` | Creative Id |
+| **Metric** | `action_clicks` | Action Clicks |
+| **Metric** | `ad_unit_clicks` | Ad Unit Clicks |
+| **Metric** | `approximate_member_reach` | Approximate Member Reach |
+| **Metric** | `audience_penetration` | Audience Penetration |
+| **Metric** | `clicks` | Clicks |
+| **Metric** | `cost_in_local_currency` | Cost In Local Currency |
+| **Metric** | `cost_in_usd` | Cost In USD |
+| **Metric** | `impressions` | Impressions |
+| **Metric** | `likes` | Likes |
+| **Metric** | `comments` | Comments |
+| **Metric** | `shares` | Shares |
+| **Metric** | `external_website_conversions` | External Website Conversions |
+| **Metric** | `total_engagements` | Total Engagements |
+| **Metric** | `one_click_leads` | One Click Leads |
+| **Metric** | `video_views` | Video Views |
+
+**Aggregation:** Daily
+
+---
+
+## 3. Ad Analytics By Creative With Conversion Breakdown
+
+**Report name:** `ad_analytics_by_creative_with_conversion_breakdown`
+
+Daily performance metrics grouped by creative and conversion.
+
+| Type | Field | Label |
+| --- | --- | --- |
+| **Dimension** | `campaign_id` | Campaign Id |
+| **Dimension** | `conversion_id` | Conversion Id |
+| **Dimension** | `creative_id` | Creative Id |
+| **Metric** | `external_website_conversions` | External Website Conversions |
+| **Metric** | `external_website_post_click_conversions` | External Website Post Click Conversions |
+| **Metric** | `external_website_post_view_conversions` | External Website Post View Conversions |
+| **Metric** | `conversion_value_in_local_currency` | Conversion Value In Local Currency |
+| **Metric** | `viral_external_website_conversions` | Viral External Website Conversions |
+| **Metric** | `viral_external_website_post_click_conversions` | Viral External Website Post Click Conversions |
+| **Metric** | `viral_external_website_post_view_conversions` | Viral External Website Post View Conversions |
+
+**Aggregation:** Daily
+
+---
+
+## 4. Monthly Ad Analytics by Member Country
+
+**Report name:** `monthly_ad_analytics_by_member_country`
+
+Monthly performance metrics grouped by member country.
+
+| Type | Field | Label |
+| --- | --- | --- |
+| **Dimension** | `member_country` | Member Country |
+| **Dimension** | `campaign_id` | Campaign ID |
+| **Metric** | `clicks` | Clicks |
+| **Metric** | `cost_in_local_currency` | Cost In Local Currency |
+| **Metric** | `impressions` | Impressions |
+
+**Aggregation:** Monthly
+
+---
+
+## 5. Monthly Ad Analytics By Member Seniority
+
+**Report name:** `monthly_ad_analytics_by_member_seniority`
+
+Monthly performance metrics grouped by member seniority.
+
+| Type | Field | Label |
+| --- | --- | --- |
+| **Dimension** | `campaign_id` | Campaign Id |
+| **Dimension** | `member_seniority` | Member Seniority |
+| **Metric** | `clicks` | Clicks |
+| **Metric** | `cost_in_local_currency` | Cost In Local Currency |
+| **Metric** | `impressions` | Impressions |
+
+**Aggregation:** Monthly
+
+---
+
+## 6. Monthly Ad Analytics By Member Company
+
+**Report name:** `monthly_ad_analytics_by_member_company`
+
+Monthly performance metrics grouped by member company.
+
+| Type | Field | Label |
+| --- | --- | --- |
+| **Dimension** | `campaign_id` | Campaign Id |
+| **Dimension** | `member_organization` | Member Organization |
+| **Metric** | `clicks` | Clicks |
+| **Metric** | `cost_in_local_currency` | Cost In Local Currency |
+| **Metric** | `impressions` | Impressions |
+
+**Aggregation:** Monthly
+
+---
+
+## 7. Monthly Ad Analytics By Member Job Title
+
+**Report name:** `monthly_ad_analytics_by_member_job_title`
+
+Monthly performance metrics grouped by member job title.
+
+| Type | Field | Label |
+| --- | --- | --- |
+| **Dimension** | `campaign_id` | Campaign Id |
+| **Dimension** | `member_job_title` | Member Job Title |
+| **Metric** | `clicks` | Clicks |
+| **Metric** | `cost_in_local_currency` | Cost In Local Currency |
+| **Metric** | `impressions` | Impressions |
+
+**Aggregation:** Monthly
+
+---
+
+## 8. Monthly Ad Analytics By Member Location
+
+**Report name:** `monthly_ad_analytics_by_member_location`
+
+Monthly performance metrics grouped by member location.
+
+| Type | Field | Label |
+| --- | --- | --- |
+| **Dimension** | `campaign_id` | Campaign Id |
+| **Dimension** | `member_location` | Member Location |
+| **Metric** | `clicks` | Clicks |
+| **Metric** | `cost_in_local_currency` | Cost In Local Currency |
+| **Metric** | `impressions` | Impressions |
+
+**Aggregation:** Monthly
+
+---
+
+## 9. Monthly Ad Analytics By Member Company Size
+
+**Report name:** `monthly_ad_analytics_by_member_company_size`
+
+Monthly performance metrics grouped by member company size.
+
+| Type | Field | Label |
+| --- | --- | --- |
+| **Dimension** | `member_company_size` | Member Company Size |
+| **Dimension** | `campaign_id` | Campaign Id |
+| **Metric** | `clicks` | Clicks |
+| **Metric** | `cost_in_local_currency` | Cost In Local Currency |
+| **Metric** | `impressions` | Impressions |
+
+**Aggregation:** Monthly
+
+---
+
+## 10. Monthly Ad Analytics By Member Job Function
+
+**Report name:** `monthly_ad_analytics_by_member_job_function`
+
+Monthly performance metrics grouped by member job function.
+
+| Type | Field | Label |
+| --- | --- | --- |
+| **Dimension** | `campaign_id` | Campaign Id |
+| **Dimension** | `member_job_function` | Member Job Function |
+| **Metric** | `clicks` | Clicks |
+| **Metric** | `cost_in_local_currency` | Cost In Local Currency |
+| **Metric** | `impressions` | Impressions |
+
+**Aggregation:** Monthly
+
+---
+
+## 11. Monthly Ad Analytics By Member Industry
+
+**Report name:** `monthly_ad_analytics_by_member_industry`
+
+Monthly performance metrics grouped by member industry.
+
+| Type | Field | Label |
+| --- | --- | --- |
+| **Dimension** | `campaign_id` | Campaign Id |
+| **Dimension** | `member_industry` | Member Industry |
+| **Metric** | `clicks` | Clicks |
+| **Metric** | `cost_in_local_currency` | Cost In Local Currency |
+| **Metric** | `impressions` | Impressions |
+
+**Aggregation:** Monthly
+
+---

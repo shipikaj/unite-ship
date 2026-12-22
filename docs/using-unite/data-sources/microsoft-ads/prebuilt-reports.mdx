@@ -1,0 +1,806 @@
+---
+title: Prebuilt Reports
+description: Explore the predefined Microsoft Ads reports available in Unite.
+sidebar_position: 3
+---
+
+# Prebuilt Reports
+
+Unite provides a collection of predefined Microsoft Ads reports for common campaign, ad group, ad, keyword, search query, shopping, conversion, and audience reporting requirements. Each report includes a predefined set of dimensions and metrics, allowing you to configure a pipeline without manually selecting report fields.
+
+Use a prebuilt report when the available field set meets your reporting requirements. Otherwise, create a custom report by selecting the required dimensions and metrics.
+
+---
+
+## Available reports
+
+| Report | Aggregation |
+| --- | --- |
+| Ad Extension Detail Daily | Daily |
+| Budget Summary Daily | Daily |
+| Campaign Performance Report | Daily |
+| Asset Group Performance Report | Daily |
+| Account Daily | Daily |
+| Ad Group Daily | Daily |
+| Ad Daily | Daily |
+| Keyword Daily | Daily |
+| Search Query Daily | Daily |
+| Geographic Daily | Daily |
+| User Location Daily | Daily |
+| Age Gender Daily | Daily |
+| Product Dimension Daily | Daily |
+| Product Partition Daily | Daily |
+| Conversion Daily | Daily |
+| Goals and Funnels Daily | Daily |
+| Audience Daily | Daily |
+| Professional Demographics Daily | Daily |
+| Destination URL Daily | Daily |
+| DSA Auto Target Daily | Daily |
+| DSA Category Daily | Daily |
+| DSA Search Query Daily | Daily |
+
+---
+
+## 1. Ad Extension Detail Daily
+
+**Report name:** `ad_extension_detail_daily`
+
+Daily ad extension performance broken down by ad.
+
+| Type | Field | Label |
+| --- | --- | --- |
+| **Dimension** | `account_id` | AccountId |
+| **Dimension** | `account_name` | AccountName |
+| **Dimension** | `campaign_id` | CampaignId |
+| **Dimension** | `campaign_name` | CampaignName |
+| **Dimension** | `ad_group_id` | AdGroupId |
+| **Dimension** | `ad_group_name` | AdGroupName |
+| **Dimension** | `ad_id` | AdId |
+| **Dimension** | `ad_title` | AdTitle |
+| **Dimension** | `ad_extension_id` | AdExtensionId |
+| **Dimension** | `ad_extension_type` | AdExtensionType |
+| **Dimension** | `ad_extension_version` | AdExtensionVersion |
+| **Dimension** | `device_type` | DeviceType |
+| **Dimension** | `network` | Network |
+| **Dimension** | `goal` | Goal |
+| **Dimension** | `goal_id` | GoalId |
+| **Dimension** | `goal_type` | GoalType |
+| **Dimension** | `date` | Date |
+| **Metric** | `impressions` | Impressions |
+| **Metric** | `clicks` | Clicks |
+| **Metric** | `total_clicks` | TotalClicks |
+| **Metric** | `ctr` | Ctr |
+| **Metric** | `average_cpc` | AverageCpc |
+| **Metric** | `spend` | Spend |
+| **Metric** | `conversions_qualified` | ConversionsQualified |
+| **Metric** | `all_conversions_qualified` | AllConversionsQualified |
+| **Metric** | `conversion_rate` | ConversionRate |
+| **Metric** | `cost_per_conversion` | CostPerConversion |
+| **Metric** | `revenue` | Revenue |
+| **Metric** | `revenue_per_conversion` | RevenuePerConversion |
+| **Metric** | `return_on_ad_spend` | ReturnOnAdSpend |
+| **Metric** | `assists` | Assists |
+| **Metric** | `cost_per_assist` | CostPerAssist |
+| **Metric** | `revenue_per_assist` | RevenuePerAssist |
+
+**Aggregation:** Daily
+
+---
+
+## 2. Budget Summary Daily
+
+**Report name:** `budget_summary_daily`
+
+Daily campaign budget tracking, including monthly budget, month-to-date spend, and daily spend.
+
+| Type | Field | Label |
+| --- | --- | --- |
+| **Dimension** | `account_id` | AccountId |
+| **Dimension** | `account_name` | AccountName |
+| **Dimension** | `account_number` | AccountNumber |
+| **Dimension** | `campaign_id` | CampaignId |
+| **Dimension** | `campaign_name` | CampaignName |
+| **Dimension** | `currency_code` | CurrencyCode |
+| **Dimension** | `date` | Date |
+| **Metric** | `monthly_budget` | MonthlyBudget |
+| **Metric** | `month_to_date_spend` | MonthToDateSpend |
+| **Metric** | `daily_spend` | DailySpend |
+
+**Aggregation:** Daily
+
+---
+
+## 3. Campaign Performance Report
+
+**Report name:** `campaign_performance`
+
+Report showing performance metrics for Microsoft Ads campaigns.
+
+| Type | Field | Label |
+| --- | --- | --- |
+| **Dimension** | `account_id` | AccountId |
+| **Dimension** | `account_name` | AccountName |
+| **Dimension** | `account_number` | AccountNumber |
+| **Dimension** | `campaign_id` | CampaignId |
+| **Dimension** | `campaign_name` | CampaignName |
+| **Dimension** | `campaign_status` | CampaignStatus |
+| **Dimension** | `campaign_type` | CampaignType |
+| **Dimension** | `currency_code` | CurrencyCode |
+| **Dimension** | `ad_distribution` | AdDistribution |
+| **Dimension** | `network` | Network |
+| **Dimension** | `date` | Date |
+| **Metric** | `impressions` | Impressions |
+| **Metric** | `clicks` | Clicks |
+| **Metric** | `ctr` | Ctr |
+| **Metric** | `average_cpc` | AverageCpc |
+| **Metric** | `spend` | Spend |
+| **Metric** | `conversions_qualified` | ConversionsQualified |
+| **Metric** | `conversion_rate` | ConversionRate |
+| **Metric** | `cost_per_conversion` | CostPerConversion |
+| **Metric** | `revenue` | Revenue |
+| **Metric** | `return_on_ad_spend` | ReturnOnAdSpend |
+
+**Aggregation:** Daily
+
+---
+
+## 4. Asset Group Performance Report
+
+**Report name:** `asset_group_performance`
+
+Report showing performance metrics for Performance Max asset groups.
+
+| Type | Field | Label |
+| --- | --- | --- |
+| **Dimension** | `account_name` | AccountName |
+| **Dimension** | `account_id` | AccountId |
+| **Dimension** | `account_status` | AccountStatus |
+| **Dimension** | `campaign_name` | CampaignName |
+| **Dimension** | `campaign_id` | CampaignId |
+| **Dimension** | `campaign_status` | CampaignStatus |
+| **Dimension** | `asset_group_id` | AssetGroupId |
+| **Dimension** | `asset_group_name` | AssetGroupName |
+| **Dimension** | `asset_group_status` | AssetGroupStatus |
+| **Dimension** | `date` | Date |
+| **Metric** | `impressions` | Impressions |
+| **Metric** | `clicks` | Clicks |
+| **Metric** | `ctr` | Ctr |
+| **Metric** | `average_cpc` | AverageCpc |
+| **Metric** | `spend` | Spend |
+| **Metric** | `conversions` | Conversions |
+| **Metric** | `revenue` | Revenue |
+| **Metric** | `return_on_ad_spend` | ReturnOnAdSpend |
+
+**Aggregation:** Daily
+
+---
+
+## 5. Account Daily
+
+**Report name:** `account_daily`
+
+Daily account performance by device and network.
+
+| Type | Field | Label |
+| --- | --- | --- |
+| **Dimension** | `account_id` | AccountId |
+| **Dimension** | `account_name` | AccountName |
+| **Dimension** | `device_type` | DeviceType |
+| **Dimension** | `network` | Network |
+| **Dimension** | `date` | Date |
+| **Metric** | `impressions` | Impressions |
+| **Metric** | `clicks` | Clicks |
+| **Metric** | `ctr` | Ctr |
+| **Metric** | `average_cpc` | AverageCpc |
+| **Metric** | `average_cpm` | AverageCpm |
+| **Metric** | `spend` | Spend |
+| **Metric** | `conversions_qualified` | ConversionsQualified |
+| **Metric** | `revenue` | Revenue |
+| **Metric** | `all_conversions_qualified` | AllConversionsQualified |
+| **Metric** | `all_revenue` | AllRevenue |
+| **Metric** | `impression_share_percent` | ImpressionSharePercent |
+| **Metric** | `impression_lost_to_budget_percent` | ImpressionLostToBudgetPercent |
+| **Metric** | `impression_lost_to_rank_agg_percent` | ImpressionLostToRankAggPercent |
+| **Metric** | `absolute_top_impression_rate_percent` | AbsoluteTopImpressionRatePercent |
+| **Metric** | `top_impression_rate_percent` | TopImpressionRatePercent |
+
+**Aggregation:** Daily
+
+---
+
+## 6. Ad Group Daily
+
+**Report name:** `ad_group_daily`
+
+Daily ad group performance by device and network.
+
+| Type | Field | Label |
+| --- | --- | --- |
+| **Dimension** | `account_id` | AccountId |
+| **Dimension** | `campaign_id` | CampaignId |
+| **Dimension** | `ad_group_id` | AdGroupId |
+| **Dimension** | `ad_group_name` | AdGroupName |
+| **Dimension** | `device_type` | DeviceType |
+| **Dimension** | `network` | Network |
+| **Dimension** | `date` | Date |
+| **Metric** | `impressions` | Impressions |
+| **Metric** | `clicks` | Clicks |
+| **Metric** | `ctr` | Ctr |
+| **Metric** | `average_cpc` | AverageCpc |
+| **Metric** | `average_cpm` | AverageCpm |
+| **Metric** | `spend` | Spend |
+| **Metric** | `conversions_qualified` | ConversionsQualified |
+| **Metric** | `revenue` | Revenue |
+| **Metric** | `all_conversions_qualified` | AllConversionsQualified |
+| **Metric** | `all_revenue` | AllRevenue |
+| **Metric** | `impression_share_percent` | ImpressionSharePercent |
+| **Metric** | `impression_lost_to_budget_percent` | ImpressionLostToBudgetPercent |
+| **Metric** | `impression_lost_to_rank_agg_percent` | ImpressionLostToRankAggPercent |
+| **Metric** | `absolute_top_impression_rate_percent` | AbsoluteTopImpressionRatePercent |
+| **Metric** | `top_impression_rate_percent` | TopImpressionRatePercent |
+
+**Aggregation:** Daily
+
+---
+
+## 7. Ad Daily
+
+**Report name:** `ad_daily`
+
+Daily ad performance, including video engagement metrics.
+
+| Type | Field | Label |
+| --- | --- | --- |
+| **Dimension** | `account_id` | AccountId |
+| **Dimension** | `campaign_id` | CampaignId |
+| **Dimension** | `ad_group_id` | AdGroupId |
+| **Dimension** | `ad_group_name` | AdGroupName |
+| **Dimension** | `ad_id` | AdId |
+| **Dimension** | `ad_type` | AdType |
+| **Dimension** | `ad_description` | AdDescription |
+| **Dimension** | `ad_description2` | AdDescription2 |
+| **Dimension** | `device_type` | DeviceType |
+| **Dimension** | `network` | Network |
+| **Dimension** | `date` | Date |
+| **Metric** | `impressions` | Impressions |
+| **Metric** | `clicks` | Clicks |
+| **Metric** | `ctr` | Ctr |
+| **Metric** | `average_cpc` | AverageCpc |
+| **Metric** | `average_cpm` | AverageCpm |
+| **Metric** | `spend` | Spend |
+| **Metric** | `conversions_qualified` | ConversionsQualified |
+| **Metric** | `revenue` | Revenue |
+| **Metric** | `all_conversions_qualified` | AllConversionsQualified |
+| **Metric** | `all_revenue` | AllRevenue |
+| **Metric** | `video_views` | VideoViews |
+| **Metric** | `view_through_rate` | ViewThroughRate |
+| **Metric** | `average_cpv` | AverageCPV |
+| **Metric** | `video_views_at25_percent` | VideoViewsAt25Percent |
+| **Metric** | `video_views_at50_percent` | VideoViewsAt50Percent |
+| **Metric** | `video_views_at75_percent` | VideoViewsAt75Percent |
+| **Metric** | `completed_video_views` | CompletedVideoViews |
+| **Metric** | `video_completion_rate` | VideoCompletionRate |
+| **Metric** | `total_watch_time_in_ms` | TotalWatchTimeInMS |
+| **Metric** | `average_watch_time_per_video_view` | AverageWatchTimePerVideoView |
+| **Metric** | `average_watch_time_per_impression` | AverageWatchTimePerImpression |
+
+**Aggregation:** Daily
+
+---
+
+## 8. Keyword Daily
+
+**Report name:** `keyword_daily`
+
+Daily keyword performance with quality score and bid.
+
+| Type | Field | Label |
+| --- | --- | --- |
+| **Dimension** | `account_id` | AccountId |
+| **Dimension** | `campaign_id` | CampaignId |
+| **Dimension** | `campaign_name` | CampaignName |
+| **Dimension** | `ad_group_id` | AdGroupId |
+| **Dimension** | `ad_group_name` | AdGroupName |
+| **Dimension** | `keyword_id` | KeywordId |
+| **Dimension** | `keyword` | Keyword |
+| **Dimension** | `delivered_match_type` | DeliveredMatchType |
+| **Dimension** | `current_max_cpc` | CurrentMaxCpc |
+| **Dimension** | `quality_score` | QualityScore |
+| **Dimension** | `device_type` | DeviceType |
+| **Dimension** | `network` | Network |
+| **Dimension** | `date` | Date |
+| **Metric** | `impressions` | Impressions |
+| **Metric** | `clicks` | Clicks |
+| **Metric** | `ctr` | Ctr |
+| **Metric** | `average_cpc` | AverageCpc |
+| **Metric** | `average_cpm` | AverageCpm |
+| **Metric** | `spend` | Spend |
+| **Metric** | `conversions_qualified` | ConversionsQualified |
+| **Metric** | `revenue` | Revenue |
+| **Metric** | `all_conversions_qualified` | AllConversionsQualified |
+| **Metric** | `all_revenue` | AllRevenue |
+
+**Aggregation:** Daily
+
+---
+
+## 9. Search Query Daily
+
+**Report name:** `search_query_daily`
+
+Daily search query performance. Includes only the last 30 days of significant search terms.
+
+| Type | Field | Label |
+| --- | --- | --- |
+| **Dimension** | `account_id` | AccountId |
+| **Dimension** | `campaign_id` | CampaignId |
+| **Dimension** | `campaign_name` | CampaignName |
+| **Dimension** | `ad_group_id` | AdGroupId |
+| **Dimension** | `ad_group_name` | AdGroupName |
+| **Dimension** | `keyword_id` | KeywordId |
+| **Dimension** | `keyword` | Keyword |
+| **Dimension** | `search_query` | SearchQuery |
+| **Dimension** | `delivered_match_type` | DeliveredMatchType |
+| **Dimension** | `device_type` | DeviceType |
+| **Dimension** | `network` | Network |
+| **Dimension** | `date` | Date |
+| **Metric** | `impressions` | Impressions |
+| **Metric** | `clicks` | Clicks |
+| **Metric** | `ctr` | Ctr |
+| **Metric** | `average_cpc` | AverageCpc |
+| **Metric** | `average_cpm` | AverageCpm |
+| **Metric** | `spend` | Spend |
+| **Metric** | `conversions_qualified` | ConversionsQualified |
+| **Metric** | `revenue` | Revenue |
+| **Metric** | `all_conversions_qualified` | AllConversionsQualified |
+| **Metric** | `all_revenue` | AllRevenue |
+
+**Aggregation:** Daily
+
+---
+
+## 10. Geographic Daily
+
+**Report name:** `geographic_daily`
+
+Daily performance by user location.
+
+| Type | Field | Label |
+| --- | --- | --- |
+| **Dimension** | `account_id` | AccountId |
+| **Dimension** | `campaign_id` | CampaignId |
+| **Dimension** | `campaign_name` | CampaignName |
+| **Dimension** | `ad_group_id` | AdGroupId |
+| **Dimension** | `ad_group_name` | AdGroupName |
+| **Dimension** | `country` | Country |
+| **Dimension** | `state` | State |
+| **Dimension** | `metro_area` | MetroArea |
+| **Dimension** | `city` | City |
+| **Dimension** | `location_type` | LocationType |
+| **Dimension** | `most_specific_location` | MostSpecificLocation |
+| **Dimension** | `device_type` | DeviceType |
+| **Dimension** | `network` | Network |
+| **Dimension** | `date` | Date |
+| **Metric** | `impressions` | Impressions |
+| **Metric** | `clicks` | Clicks |
+| **Metric** | `ctr` | Ctr |
+| **Metric** | `average_cpc` | AverageCpc |
+| **Metric** | `average_cpm` | AverageCpm |
+| **Metric** | `spend` | Spend |
+| **Metric** | `conversions_qualified` | ConversionsQualified |
+| **Metric** | `revenue` | Revenue |
+| **Metric** | `all_conversions_qualified` | AllConversionsQualified |
+| **Metric** | `all_revenue` | AllRevenue |
+
+**Aggregation:** Daily
+
+---
+
+## 11. User Location Daily
+
+**Report name:** `user_location_daily`
+
+Daily performance by user location and query intent location.
+
+| Type | Field | Label |
+| --- | --- | --- |
+| **Dimension** | `account_id` | AccountId |
+| **Dimension** | `campaign_id` | CampaignId |
+| **Dimension** | `campaign_name` | CampaignName |
+| **Dimension** | `ad_group_id` | AdGroupId |
+| **Dimension** | `ad_group_name` | AdGroupName |
+| **Dimension** | `country` | Country |
+| **Dimension** | `state` | State |
+| **Dimension** | `metro_area` | MetroArea |
+| **Dimension** | `city` | City |
+| **Dimension** | `location_id` | LocationId |
+| **Dimension** | `query_intent_country` | QueryIntentCountry |
+| **Dimension** | `query_intent_state` | QueryIntentState |
+| **Dimension** | `query_intent_city` | QueryIntentCity |
+| **Dimension** | `query_intent_dma` | QueryIntentDMA |
+| **Dimension** | `device_type` | DeviceType |
+| **Dimension** | `network` | Network |
+| **Dimension** | `date` | Date |
+| **Metric** | `impressions` | Impressions |
+| **Metric** | `clicks` | Clicks |
+| **Metric** | `ctr` | Ctr |
+| **Metric** | `average_cpc` | AverageCpc |
+| **Metric** | `average_cpm` | AverageCpm |
+| **Metric** | `spend` | Spend |
+| **Metric** | `conversions_qualified` | ConversionsQualified |
+| **Metric** | `revenue` | Revenue |
+| **Metric** | `all_conversions_qualified` | AllConversionsQualified |
+| **Metric** | `all_revenue` | AllRevenue |
+
+**Aggregation:** Daily
+
+---
+
+## 12. Age Gender Daily
+
+**Report name:** `age_gender_daily`
+
+Daily performance by audience age group and gender.
+
+| Type | Field | Label |
+| --- | --- | --- |
+| **Dimension** | `account_id` | AccountId |
+| **Dimension** | `campaign_id` | CampaignId |
+| **Dimension** | `campaign_name` | CampaignName |
+| **Dimension** | `ad_group_id` | AdGroupId |
+| **Dimension** | `ad_group_name` | AdGroupName |
+| **Dimension** | `age_group` | AgeGroup |
+| **Dimension** | `gender` | Gender |
+| **Dimension** | `date` | Date |
+| **Metric** | `impressions` | Impressions |
+| **Metric** | `clicks` | Clicks |
+| **Metric** | `spend` | Spend |
+| **Metric** | `conversions_qualified` | ConversionsQualified |
+| **Metric** | `revenue` | Revenue |
+| **Metric** | `all_conversions_qualified` | AllConversionsQualified |
+| **Metric** | `all_revenue` | AllRevenue |
+
+**Aggregation:** Daily
+
+---
+
+## 13. Product Dimension Daily
+
+**Report name:** `product_dimension_daily`
+
+Daily Shopping campaign performance by product.
+
+| Type | Field | Label |
+| --- | --- | --- |
+| **Dimension** | `campaign_id` | CampaignId |
+| **Dimension** | `campaign_name` | CampaignName |
+| **Dimension** | `ad_group_id` | AdGroupId |
+| **Dimension** | `ad_group_name` | AdGroupName |
+| **Dimension** | `ad_id` | AdId |
+| **Dimension** | `merchant_product_id` | MerchantProductId |
+| **Dimension** | `title` | Title |
+| **Dimension** | `device_type` | DeviceType |
+| **Dimension** | `network` | Network |
+| **Dimension** | `date` | Date |
+| **Metric** | `impressions` | Impressions |
+| **Metric** | `clicks` | Clicks |
+| **Metric** | `ctr` | Ctr |
+| **Metric** | `average_cpc` | AverageCpc |
+| **Metric** | `average_cpm` | AverageCpm |
+| **Metric** | `spend` | Spend |
+| **Metric** | `conversions_qualified` | ConversionsQualified |
+| **Metric** | `revenue` | Revenue |
+| **Metric** | `all_conversions_qualified` | AllConversionsQualified |
+| **Metric** | `all_revenue` | AllRevenue |
+| **Metric** | `absolute_top_impression_rate_percent` | AbsoluteTopImpressionRatePercent |
+
+**Aggregation:** Daily
+
+---
+
+## 14. Product Partition Daily
+
+**Report name:** `product_partition_daily`
+
+Daily Shopping campaign performance by product partition (listing group).
+
+| Type | Field | Label |
+| --- | --- | --- |
+| **Dimension** | `account_id` | AccountId |
+| **Dimension** | `campaign_id` | CampaignId |
+| **Dimension** | `campaign_name` | CampaignName |
+| **Dimension** | `ad_group_id` | AdGroupId |
+| **Dimension** | `ad_group_name` | AdGroupName |
+| **Dimension** | `ad_group_criterion_id` | AdGroupCriterionId |
+| **Dimension** | `partition_type` | PartitionType |
+| **Dimension** | `product_group` | ProductGroup |
+| **Dimension** | `current_max_cpc` | CurrentMaxCpc |
+| **Dimension** | `device_type` | DeviceType |
+| **Dimension** | `network` | Network |
+| **Dimension** | `date` | Date |
+| **Metric** | `impressions` | Impressions |
+| **Metric** | `clicks` | Clicks |
+| **Metric** | `ctr` | Ctr |
+| **Metric** | `average_cpc` | AverageCpc |
+| **Metric** | `average_cpm` | AverageCpm |
+| **Metric** | `spend` | Spend |
+| **Metric** | `conversions_qualified` | ConversionsQualified |
+| **Metric** | `revenue` | Revenue |
+| **Metric** | `all_conversions_qualified` | AllConversionsQualified |
+| **Metric** | `all_revenue` | AllRevenue |
+| **Metric** | `absolute_top_impression_rate_percent` | AbsoluteTopImpressionRatePercent |
+
+**Aggregation:** Daily
+
+---
+
+## 15. Conversion Daily
+
+**Report name:** `conversion_daily`
+
+Daily conversion performance by goal and keyword.
+
+| Type | Field | Label |
+| --- | --- | --- |
+| **Dimension** | `account_id` | AccountId |
+| **Dimension** | `campaign_id` | CampaignId |
+| **Dimension** | `campaign_name` | CampaignName |
+| **Dimension** | `ad_group_id` | AdGroupId |
+| **Dimension** | `ad_group_name` | AdGroupName |
+| **Dimension** | `keyword_id` | KeywordId |
+| **Dimension** | `keyword` | Keyword |
+| **Dimension** | `goal` | Goal |
+| **Dimension** | `goal_type` | GoalType |
+| **Dimension** | `device_type` | DeviceType |
+| **Dimension** | `date` | Date |
+| **Metric** | `impressions` | Impressions |
+| **Metric** | `clicks` | Clicks |
+| **Metric** | `ctr` | Ctr |
+| **Metric** | `spend` | Spend |
+| **Metric** | `conversions_qualified` | ConversionsQualified |
+| **Metric** | `revenue` | Revenue |
+| **Metric** | `all_conversions_qualified` | AllConversionsQualified |
+| **Metric** | `all_revenue` | AllRevenue |
+| **Metric** | `assists` | Assists |
+
+**Aggregation:** Daily
+
+---
+
+## 16. Goals and Funnels Daily
+
+**Report name:** `goals_and_funnels_daily`
+
+Daily goal conversion performance, including view-through conversions and assists.
+
+| Type | Field | Label |
+| --- | --- | --- |
+| **Dimension** | `account_id` | AccountId |
+| **Dimension** | `campaign_id` | CampaignId |
+| **Dimension** | `campaign_name` | CampaignName |
+| **Dimension** | `ad_group_id` | AdGroupId |
+| **Dimension** | `ad_group_name` | AdGroupName |
+| **Dimension** | `keyword_id` | KeywordId |
+| **Dimension** | `keyword` | Keyword |
+| **Dimension** | `goal` | Goal |
+| **Dimension** | `goal_id` | GoalId |
+| **Dimension** | `goal_type` | GoalType |
+| **Dimension** | `device_type` | DeviceType |
+| **Dimension** | `date` | Date |
+| **Metric** | `all_conversions_qualified` | AllConversionsQualified |
+| **Metric** | `all_revenue` | AllRevenue |
+| **Metric** | `assists` | Assists |
+| **Metric** | `view_through_conversions_qualified` | ViewThroughConversionsQualified |
+| **Metric** | `conversion_delay` | ConversionDelay |
+| **Metric** | `view_through_revenue` | ViewThroughRevenue |
+
+**Aggregation:** Daily
+
+---
+
+## 17. Audience Daily
+
+**Report name:** `audience_daily`
+
+Daily performance by remarketing or audience list.
+
+| Type | Field | Label |
+| --- | --- | --- |
+| **Dimension** | `account_id` | AccountId |
+| **Dimension** | `campaign_id` | CampaignId |
+| **Dimension** | `campaign_name` | CampaignName |
+| **Dimension** | `ad_group_id` | AdGroupId |
+| **Dimension** | `ad_group_name` | AdGroupName |
+| **Dimension** | `audience_id` | AudienceId |
+| **Dimension** | `audience_name` | AudienceName |
+| **Dimension** | `audience_type` | AudienceType |
+| **Dimension** | `association_level` | AssociationLevel |
+| **Dimension** | `association_status` | AssociationStatus |
+| **Dimension** | `bid_adjustment` | BidAdjustment |
+| **Dimension** | `date` | Date |
+| **Metric** | `impressions` | Impressions |
+| **Metric** | `clicks` | Clicks |
+| **Metric** | `ctr` | Ctr |
+| **Metric** | `average_cpc` | AverageCpc |
+| **Metric** | `average_cpm` | AverageCpm |
+| **Metric** | `spend` | Spend |
+| **Metric** | `conversions_qualified` | ConversionsQualified |
+| **Metric** | `revenue` | Revenue |
+| **Metric** | `all_conversions_qualified` | AllConversionsQualified |
+| **Metric** | `all_revenue` | AllRevenue |
+
+**Aggregation:** Daily
+
+---
+
+## 18. Professional Demographics Daily
+
+**Report name:** `professional_demographics_daily`
+
+Daily performance by professional demographics, including company, industry, and job function.
+
+| Type | Field | Label |
+| --- | --- | --- |
+| **Dimension** | `account_id` | AccountId |
+| **Dimension** | `account_name` | AccountName |
+| **Dimension** | `campaign_id` | CampaignId |
+| **Dimension** | `campaign_name` | CampaignName |
+| **Dimension** | `ad_group_id` | AdGroupId |
+| **Dimension** | `ad_group_name` | AdGroupName |
+| **Dimension** | `company_name` | CompanyName |
+| **Dimension** | `industry_name` | IndustryName |
+| **Dimension** | `job_function_name` | JobFunctionName |
+| **Dimension** | `linked_in_segment_name` | LinkedInSegmentName |
+| **Dimension** | `linked_in_segment_type` | LinkedInSegmentType |
+| **Dimension** | `language` | Language |
+| **Dimension** | `date` | Date |
+| **Metric** | `impressions` | Impressions |
+| **Metric** | `clicks` | Clicks |
+| **Metric** | `spend` | Spend |
+| **Metric** | `conversions_qualified` | ConversionsQualified |
+| **Metric** | `revenue` | Revenue |
+| **Metric** | `all_conversions_qualified` | AllConversionsQualified |
+| **Metric** | `all_revenue` | AllRevenue |
+
+**Aggregation:** Daily
+
+---
+
+## 19. Destination URL Daily
+
+**Report name:** `destination_url_daily`
+
+Daily performance by destination and final URL.
+
+| Type | Field | Label |
+| --- | --- | --- |
+| **Dimension** | `account_id` | AccountId |
+| **Dimension** | `campaign_id` | CampaignId |
+| **Dimension** | `campaign_name` | CampaignName |
+| **Dimension** | `ad_group_id` | AdGroupId |
+| **Dimension** | `ad_group_name` | AdGroupName |
+| **Dimension** | `ad_id` | AdId |
+| **Dimension** | `destination_url` | DestinationUrl |
+| **Dimension** | `final_url` | FinalUrl |
+| **Dimension** | `delivered_match_type` | DeliveredMatchType |
+| **Dimension** | `device_type` | DeviceType |
+| **Dimension** | `network` | Network |
+| **Dimension** | `date` | Date |
+| **Metric** | `impressions` | Impressions |
+| **Metric** | `clicks` | Clicks |
+| **Metric** | `ctr` | Ctr |
+| **Metric** | `average_cpc` | AverageCpc |
+| **Metric** | `average_cpm` | AverageCpm |
+| **Metric** | `spend` | Spend |
+| **Metric** | `conversions_qualified` | ConversionsQualified |
+| **Metric** | `revenue` | Revenue |
+| **Metric** | `all_conversions_qualified` | AllConversionsQualified |
+| **Metric** | `all_revenue` | AllRevenue |
+
+**Aggregation:** Daily
+
+---
+
+## 20. DSA Auto Target Daily
+
+**Report name:** `dsa_auto_target_daily`
+
+Daily Dynamic Search Ads performance by auto target (matched webpage).
+
+| Type | Field | Label |
+| --- | --- | --- |
+| **Dimension** | `account_id` | AccountId |
+| **Dimension** | `campaign_id` | CampaignId |
+| **Dimension** | `campaign_name` | CampaignName |
+| **Dimension** | `ad_group_id` | AdGroupId |
+| **Dimension** | `ad_group_name` | AdGroupName |
+| **Dimension** | `dynamic_ad_target_id` | DynamicAdTargetId |
+| **Dimension** | `dynamic_ad_target` | DynamicAdTarget |
+| **Dimension** | `website_coverage` | WebsiteCoverage |
+| **Dimension** | `device_type` | DeviceType |
+| **Dimension** | `network` | Network |
+| **Dimension** | `date` | Date |
+| **Metric** | `impressions` | Impressions |
+| **Metric** | `clicks` | Clicks |
+| **Metric** | `ctr` | Ctr |
+| **Metric** | `average_cpc` | AverageCpc |
+| **Metric** | `average_cpm` | AverageCpm |
+| **Metric** | `spend` | Spend |
+| **Metric** | `conversions_qualified` | ConversionsQualified |
+| **Metric** | `revenue` | Revenue |
+| **Metric** | `all_conversions_qualified` | AllConversionsQualified |
+| **Metric** | `all_revenue` | AllRevenue |
+
+**Aggregation:** Daily
+
+---
+
+## 21. DSA Category Daily
+
+**Report name:** `dsa_category_daily`
+
+Daily Dynamic Search Ads performance by matched category.
+
+| Type | Field | Label |
+| --- | --- | --- |
+| **Dimension** | `account_id` | AccountId |
+| **Dimension** | `campaign_id` | CampaignId |
+| **Dimension** | `campaign_name` | CampaignName |
+| **Dimension** | `ad_group_id` | AdGroupId |
+| **Dimension** | `ad_group_name` | AdGroupName |
+| **Dimension** | `category0` | Category0 |
+| **Dimension** | `category1` | Category1 |
+| **Dimension** | `category2` | Category2 |
+| **Dimension** | `device_type` | DeviceType |
+| **Dimension** | `network` | Network |
+| **Dimension** | `date` | Date |
+| **Metric** | `impressions` | Impressions |
+| **Metric** | `clicks` | Clicks |
+| **Metric** | `ctr` | Ctr |
+| **Metric** | `average_cpc` | AverageCpc |
+| **Metric** | `average_cpm` | AverageCpm |
+| **Metric** | `spend` | Spend |
+| **Metric** | `conversions_qualified` | ConversionsQualified |
+| **Metric** | `revenue` | Revenue |
+| **Metric** | `all_conversions_qualified` | AllConversionsQualified |
+| **Metric** | `all_revenue` | AllRevenue |
+
+**Aggregation:** Daily
+
+---
+
+## 22. DSA Search Query Daily
+
+**Report name:** `dsa_search_query_daily`
+
+Daily Dynamic Search Ads performance by user search query.
+
+| Type | Field | Label |
+| --- | --- | --- |
+| **Dimension** | `account_id` | AccountId |
+| **Dimension** | `campaign_id` | CampaignId |
+| **Dimension** | `campaign_name` | CampaignName |
+| **Dimension** | `ad_group_id` | AdGroupId |
+| **Dimension** | `ad_group_name` | AdGroupName |
+| **Dimension** | `search_query` | SearchQuery |
+| **Dimension** | `dynamic_ad_target` | DynamicAdTarget |
+| **Dimension** | `headline` | Headline |
+| **Dimension** | `landing_page_title` | LandingPageTitle |
+| **Dimension** | `final_url` | FinalUrl |
+| **Dimension** | `device_type` | DeviceType |
+| **Dimension** | `network` | Network |
+| **Dimension** | `date` | Date |
+| **Metric** | `impressions` | Impressions |
+| **Metric** | `clicks` | Clicks |
+| **Metric** | `ctr` | Ctr |
+| **Metric** | `average_cpc` | AverageCpc |
+| **Metric** | `average_cpm` | AverageCpm |
+| **Metric** | `spend` | Spend |
+| **Metric** | `conversions_qualified` | ConversionsQualified |
+| **Metric** | `revenue` | Revenue |
+| **Metric** | `all_conversions_qualified` | AllConversionsQualified |
+| **Metric** | `all_revenue` | AllRevenue |
+
+**Aggregation:** Daily
+
+---
